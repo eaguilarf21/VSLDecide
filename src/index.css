@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #111a2b;
+  --color-surface: #162238;
+  --color-surface-elevated: #1b2a44;
+  --color-teal-deep: #153f3c;
+  --color-turquoise: #76bba2;
+  --color-gold: #e9ba68;
+  --color-gold-hover: #f2c87b;
+  --color-sage: #d2d9b9;
+  --color-ink: #fafafa;
+
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #111a2b;
+    color: #fafafa;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #111a2b;
+    color: #fafafa;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* Subtle technical coordinate grid inspired by the course covers */
+.carto-grid {
+  background-image:
+    linear-gradient(to right, rgba(118, 187, 162, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(118, 187, 162, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Double-line cartographic panel */
+.carto-panel {
+  position: relative;
+  background: linear-gradient(155deg, rgba(22, 34, 56, 0.96) 0%, rgba(17, 26, 43, 0.96) 100%);
+  border: 1px solid rgba(118, 187, 162, 0.24);
+  box-shadow:
+    inset 0 0 0 1px rgba(233, 186, 104, 0.08),
+    0 14px 36px -18px rgba(0, 0, 0, 0.65);
+}
+
+.carto-panel-hover {
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.carto-panel-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(118, 187, 162, 0.48);
+  box-shadow:
+    inset 0 0 0 1px rgba(233, 186, 104, 0.2),
+    0 20px 44px -20px rgba(0, 0, 0, 0.78);
+}
+
+/* Luminous golden offer & media frame */
+.carto-frame-luminous {
+  position: relative;
+  background: linear-gradient(160deg, rgba(22, 34, 56, 0.98) 0%, rgba(17, 26, 43, 0.98) 100%);
+  border: 1px solid rgba(233, 186, 104, 0.52);
+  box-shadow:
+    inset 0 0 0 1px rgba(118, 187, 162, 0.22),
+    0 0 0 4px rgba(17, 26, 43, 0.6),
+    0 0 48px -14px rgba(118, 187, 162, 0.24),
+    0 0 60px -18px rgba(233, 186, 104, 0.28);
+}
+
+/* Corner registration ticks */
+.carto-ticks::before,
+.carto-ticks::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.carto-ticks::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid #e9ba68;
+  border-left: 2px solid #e9ba68;
+  border-top-left-radius: 14px;
+}
+
+.carto-ticks::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid #76bba2;
+  border-right: 2px solid #76bba2;
+  border-bottom-right-radius: 14px;
+}
+
+/* High-contrast golden conversion button */
+.cta-gold {
+  background: linear-gradient(180deg, #f0c677 0%, #e9ba68 100%);
+  color: #111a2b;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  box-shadow:
+    0 10px 28px -8px rgba(233, 186, 104, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.cta-gold:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 14px 34px -8px rgba(233, 186, 104, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.cta-gold:active {
+  transform: translateY(0);
+}
+
+.cta-gold:focus-visible {
+  outline: 2px solid #76bba2;
+  outline-offset: 3px;
+}
+
+/* Subtle offset shadow echo from the course cover typography */
+.title-accent {
+  text-shadow: 0 2px 0 rgba(233, 186, 104, 0.16);
+}
+
+/* Accessible native details/summary FAQ accordion */
+.faq-item > summary {
+  list-style: none;
+}
+
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item[open] {
+  border-color: rgba(233, 186, 104, 0.42);
+}
+
+.faq-item[open] .faq-chevron {
+  transform: rotate(180deg);
+  color: #e9ba68;
+}
+
+@supports (interpolate-size: allow-keywords) {
+  .faq-item {
+    interpolate-size: allow-keywords;
+  }
+
+  .faq-item::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition:
+      block-size 0.28s ease,
+      content-visibility 0.28s ease allow-discrete;
+  }
+
+  .faq-item[open]::details-content {
+    block-size: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .carto-panel-hover,
+  .cta-gold,
+  .faq-chevron,
+  .faq-item::details-content {
+    transition: none;
+  }
+}
