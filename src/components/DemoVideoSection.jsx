@@ -24,7 +24,7 @@ export default function DemoVideoSection() {
           <p className="mx-auto mt-4 max-w-2xl text-[1rem] leading-[1.7] text-[#D2D9B9] sm:text-[1.075rem]">
             Mira gratis la{' '}
             <strong className="font-semibold text-[#FAFAFA]">
-              Clase 1.1: ¿Qué es la vocación? (4 minutos)
+              clase: ¿Qué es la vocación? (3 minutos)
             </strong>{' '}
             y compártela con tu hijo para que conozca la dinámica y calidad
             visual del curso.
@@ -36,7 +36,7 @@ export default function DemoVideoSection() {
           <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-[#0b1220]">
             <iframe
               src={`https://www.youtube.com/embed/${siteConfig.DEMO_VIDEO_YOUTUBE_ID}?rel=0`}
-              title="Clase 1.1: ¿Qué es la vocación? — Demo gratuita de Decide tu futuro"
+              title="¿Qué es la vocación? — Demo gratuita de Decide tu futuro"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
@@ -47,7 +47,7 @@ export default function DemoVideoSection() {
 
         <div className="mx-auto mt-8 max-w-md">
           <CtaButton>
-            QUIERO EL CURSO COMPLETO POR {siteConfig.PRICE_DISPLAY} →
+            QUIERO EL CURSO COMPLETO POR {siteConfig.PRICE_DISPLAY}
           </CtaButton>
         </div>
       </div>

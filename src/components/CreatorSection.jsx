@@ -40,7 +40,7 @@ export default function CreatorSection() {
               </blockquote>
 
               <p className="mt-4 text-[0.98rem] leading-[1.7] text-[#D2D9B9]">
-                Con formación en Coaching por Valores y PNL, y más de 7 años
+                Con formación en Coaching por Valores y PNL, y más de 9 años
                 dictando talleres de habilidades blandas para jóvenes, Enrique
                 diseñó este curso para que tu hijo tenga hoy la claridad, el
                 método y las preguntas correctas que a muchos adultos nos tomó

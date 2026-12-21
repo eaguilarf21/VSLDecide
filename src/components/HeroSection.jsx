@@ -16,14 +16,14 @@ export default function HeroSection() {
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#76BBA2]/35 bg-[#153F3C]/55 px-4 py-1.5 backdrop-blur-sm">
           <CompassMark className="h-4 w-4 text-[#76BBA2] shrink-0" />
           <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-[#D2D9B9]">
-            Para padres de adolescentes de 14 a 17 años
+            Curso online para adolescentes de 14 a 17 años
           </span>
         </div>
 
         {/* H1 */}
         <h1 className="title-accent font-display text-[1.95rem] leading-[1.15] font-bold tracking-[-0.02em] text-[#FAFAFA] sm:text-[2.65rem] md:text-[2.95rem]">
-          Si alguna vez te ha costado levantarte un lunes a las 7:00 a. m. porque
-          no amas lo que haces…{' '}
+          Si te ha costado levantarte un lunes a las 7 a. m. porque no amas lo
+          que haces,{' '}
           <span className="text-[#E9BA68]">
             regálale a tu hijo una historia distinta.
           </span>
@@ -72,7 +72,7 @@ export default function HeroSection() {
         {/* Primary CTA */}
         <div className="mx-auto mt-9 max-w-lg sm:mt-10">
           <CtaButton>
-            QUIERO REGALARLE ESTA HERRAMIENTA A MI HIJO →
+            QUIERO DARLE ESTA HERRAMIENTA A MI HIJO
           </CtaButton>
           <p className="mt-3.5 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 text-[13px] sm:text-sm leading-relaxed text-[#D2D9B9]/90">
             <ShieldCheck

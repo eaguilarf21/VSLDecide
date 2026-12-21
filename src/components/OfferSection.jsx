@@ -65,7 +65,7 @@ export default function OfferSection() {
 
           {/* Main CTA */}
           <div className="mt-7">
-            <CtaButton>ADQUIRIR «DECIDE TU FUTURO» AHORA →</CtaButton>
+            <CtaButton>ADQUIRIR «DECIDE TU FUTURO» AHORA</CtaButton>
           </div>
 
           {/* Guarantee seal */}

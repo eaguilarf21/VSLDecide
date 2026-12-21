@@ -79,7 +79,7 @@ export default function MissionsSection() {
                 </strong>{' '}
                 Al terminar, tu hijo habrá construido su propia{' '}
                 <strong className="font-semibold text-[#FAFAFA]">
-                  Ruta Vocacional Personal
+                  Ruta Vocacional
                 </strong>
                 , un registro privado con sus descubrimientos, alternativas
                 investigadas y su próximo paso concreto.

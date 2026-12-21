@@ -14,16 +14,15 @@ export default function ClosingFooter() {
           </div>
 
           <h2 className="title-accent mx-auto max-w-2xl font-display text-[1.5rem] leading-[1.3] font-bold text-[#FAFAFA] sm:text-[2rem]">
-            El mejor regalo que puedes darle a tu hijo antes de que termine el
-            colegio no es una respuesta:{' '}
+            Es más fácil ayudar a un adolescente{' '}
             <span className="text-[#E9BA68]">
-              es el criterio para encontrar la suya.
+              que corregir a un adulto.
             </span>
           </h2>
 
           <div className="mx-auto mt-8 max-w-md">
             <CtaButton>
-              QUIERO ACCEDER AL CURSO POR {siteConfig.PRICE_DISPLAY} →
+              QUIERO ACCEDER AL CURSO POR {siteConfig.PRICE_DISPLAY}
             </CtaButton>
           </div>
         </div>

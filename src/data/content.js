@@ -68,7 +68,7 @@ export const missions = [
     badge: 'Inicio',
     title: 'Bienvenida',
     description:
-      'Preparación para la aventura y cómo usar su Ruta Vocacional Personal.',
+      'Preparación para la aventura y cómo usar su Ruta Vocacional.',
     image: '/images/portada-inicio.jpg',
     alt: 'Portada de Inicio: Bienvenida — Decide tu futuro',
   },
@@ -77,7 +77,7 @@ export const missions = [
     badge: 'Misión 1',
     title: 'Vocación',
     description:
-      'Descubre sus intereses naturales combinando sus verbos y los cuatro mundos de sustantivos.',
+      'Descubre sus intereses naturales combinando sus verbos y sus sustantivos.',
     image: '/images/portada-vocacion.jpg',
     alt: 'Portada de Misión 1: Vocación',
   },
@@ -132,7 +132,7 @@ export const offerIncludes = [
   '15 videoclases prácticas (5 misiones centrales) + sesiones de bienvenida y cierre',
   'Acceso al test vocacional interactivo (modelo RIASEC)',
   'Actividades prácticas de autoconocimiento y reflexión',
-  'Plantilla de texto para construir su Ruta Vocacional Personal',
+  'Plantilla de texto para construir su Ruta Vocacional',
   '12 meses de acceso ilimitado desde cualquier dispositivo',
 ];
 

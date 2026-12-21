@@ -1,4 +1,4 @@
-import { ChevronDown, MessageCircle } from 'lucide-react';
+import { ChevronDown, MessageCircle, MousePointerClick } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import { faqItems } from '../data/content';
 import { TopographicDivider } from './CartographicIcons';
@@ -43,10 +43,14 @@ export default function FaqSection() {
                       href={siteConfig.WHATSAPP_SUPPORT_URL}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-3 inline-flex items-center gap-2 rounded-full border border-[#76BBA2]/40 bg-[#153F3C]/55 px-4 py-1.5 text-[0.9rem] font-semibold text-[#76BBA2] transition-colors hover:border-[#E9BA68]/60 hover:text-[#E9BA68]"
+                      className="group mt-3 inline-flex items-center gap-2 rounded-full border border-[#76BBA2]/40 bg-[#153F3C]/55 px-4 py-1.5 text-[0.9rem] font-semibold text-[#76BBA2] transition-colors hover:border-[#E9BA68]/60 hover:text-[#E9BA68]"
                     >
                       <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                      Escribir por WhatsApp →
+                      <span>Escribir por WhatsApp</span>
+                      <MousePointerClick
+                        className="h-4 w-4 shrink-0 transition-transform duration-200 group-hover:scale-110"
+                        aria-hidden="true"
+                      />
                     </a>
                   ) : null}
                 </div>
