@@ -1,6 +1,6 @@
 export const siteConfig = {
   HOTMART_CHECKOUT_URL:
-    "https://hotmart.com/es/marketplace/productos/decide-tu-futuro-coaching-y-orientacion-vocacional-para-adolescentes/M108905262I",
+    "https://pay.hotmart.com/M108905262I",
   PRICE_DISPLAY: "49 Soles",
   DEMO_VIDEO_YOUTUBE_ID: "S79ODfkUHlk",
   // DEJAR VACÍO POR AHORA. Cuando tengas el video VSL en YouTube, coloca solo el ID (ej. "dQw4w9WgXcQ")
