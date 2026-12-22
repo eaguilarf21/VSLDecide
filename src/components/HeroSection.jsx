@@ -2,6 +2,7 @@ import { ShieldCheck } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import { CompassMark } from './CartographicIcons';
 import CtaButton from './CtaButton';
+import TrackedYouTubeVideo from './TrackedYouTubeVideo';
 
 export default function HeroSection() {
   const heroVideoId = siteConfig.HERO_VSL_YOUTUBE_ID?.trim() || '';
@@ -44,12 +45,9 @@ export default function HeroSection() {
           {heroVideoId ? (
             <div className="carto-frame-luminous carto-ticks mx-auto max-w-3xl overflow-hidden rounded-2xl p-1.5 sm:p-2">
               <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-[#0b1220]">
-                <iframe
-                  src={`https://www.youtube.com/embed/${heroVideoId}?rel=0&modestbranding=1`}
+                <TrackedYouTubeVideo
+                  videoId={heroVideoId}
                   title="Video de presentación — Decide tu futuro"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                  className="absolute inset-0 h-full w-full border-0"
                 />
               </div>
             </div>

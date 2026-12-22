@@ -2,6 +2,7 @@ import { PlayCircle } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import { TopographicDivider } from './CartographicIcons';
 import CtaButton from './CtaButton';
+import TrackedYouTubeVideo from './TrackedYouTubeVideo';
 
 export default function DemoVideoSection() {
   return (
@@ -34,13 +35,10 @@ export default function DemoVideoSection() {
         {/* Responsive 16:9 YouTube embed */}
         <div className="carto-frame-luminous carto-ticks mt-8 overflow-hidden rounded-2xl p-1.5 sm:p-2">
           <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-[#0b1220]">
-            <iframe
-              src={`https://www.youtube.com/embed/${siteConfig.DEMO_VIDEO_YOUTUBE_ID}?rel=0`}
+            <TrackedYouTubeVideo
+              videoId={siteConfig.DEMO_VIDEO_YOUTUBE_ID}
               title="¿Qué es la vocación? — Demo gratuita de Decide tu futuro"
               loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              className="absolute inset-0 h-full w-full border-0"
             />
           </div>
         </div>
